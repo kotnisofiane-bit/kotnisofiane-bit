@@ -15,6 +15,7 @@ DUBSAR peut contribuer à la préparation documentaire autour de l’AI Act. Il 
 
 ## Liens
 
+- [Profil officiel — Sofiane Kotni](https://dubsar.ai/fr/sofiane-kotni/)
 - [DUBSAR — site](https://dubsar.ai/)
 - [DUBSAR — documentation publique](https://github.com/kotnisofiane-bit/DUBSAR)
 - [LinkedIn](https://www.linkedin.com/in/sofiane-kotni/)
