@@ -1,16 +1,31 @@
-## Hi there 👋
+# Sofiane Kotni
 
-<!--
-**kotnisofiane-bit/kotnisofiane-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Créateur de DUBSAR · Gouvernance des agents IA et des automatisations · Auteur de _Digital Trust_**
 
-Here are some ideas to get you started:
+Je conçois [DUBSAR](https://dubsar.ai/), un système de gouvernance destiné aux projets et automatisations assistés par l’IA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Le travail porte sur quatre exigences :
+
+- conserver les décisions et leurs raisons ;
+- relier les affirmations aux preuves disponibles ;
+- rendre les contradictions et les limites visibles ;
+- maintenir une autorité humaine explicite sur les actions sensibles.
+
+DUBSAR peut contribuer à la préparation documentaire autour de l’AI Act. Il ne délivre ni conseil juridique, ni certification, ni verdict automatique de conformité.
+
+## Liens
+
+- [DUBSAR — site](https://dubsar.ai/)
+- [DUBSAR — documentation publique](https://github.com/kotnisofiane-bit/DUBSAR)
+- [LinkedIn](https://www.linkedin.com/in/sofiane-kotni/)
+- [_Digital Trust_ — édition française](https://www.amazon.fr/dp/B0H739BFJP)
+- [_Digital Trust_ — English edition](https://www.amazon.fr/dp/B0GZ4RH1KX)
+- [Page auteur Amazon](https://www.amazon.fr/stores/Sofiane-KOTNI/author/B0H6NBHZTC)
+
+---
+
+**Creator of DUBSAR · AI-agent and automation governance · Author of _Digital Trust_**
+
+I build DUBSAR around decision continuity, evidence, visible contradictions and explicit human authority.
+
+**Agents propose. DUBSAR preserves and checks. Humans decide.**
