@@ -21,6 +21,8 @@ DUBSAR peut contribuer à la préparation documentaire autour de l’AI Act. Il 
 - [_Digital Trust_ — édition française](https://www.amazon.fr/dp/B0H739BFJP)
 - [_Digital Trust_ — English edition](https://www.amazon.fr/dp/B0GZ4RH1KX)
 - [Page auteur Amazon](https://www.amazon.fr/stores/Sofiane-KOTNI/author/B0H6NBHZTC)
+- [Malt — audit et accompagnement](https://www.malt.fr/profile/sofianekotni)
+- [Contact professionnel](mailto:kotni.sofiane@dubsar.ai)
 
 ---
 
