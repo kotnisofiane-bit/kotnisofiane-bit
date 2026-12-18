@@ -1,0 +1,11 @@
+{
+  "format": "dubsar.evidence-index/1",
+  "case_id": "demo-copro-01",
+  "artifacts": [
+    {
+      "artifact_id": "doc-01",
+      "path": "evidence/workflow.json",
+      "sha256": "ecf65fe9a4a684b890811dda1970f2e54ec86bfa2ba23c5e3c031afba0de51fd"
+    }
+  ]
+}

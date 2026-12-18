@@ -1,0 +1,40 @@
+{
+  "format": "dubsar.automation-inventory/1",
+  "case_id": "demo-copro-01",
+  "generated_from": [
+    "doc-01"
+  ],
+  "items": [
+    {
+      "id": "relance-rapport",
+      "name": "Relance d’un prestataire",
+      "kind": "workflow",
+      "purpose": "Obtenir le rapport attendu pour la mission.",
+      "owner": null,
+      "trigger": "Chaque matin, pour les missions au statut « en attente » depuis au moins sept jours.",
+      "inputs": [
+        "Date de la demande",
+        "Identifiant du bâtiment et de la mission",
+        "Statut du rapport"
+      ],
+      "outputs": [
+        "Brouillon de relance",
+        "Message après validation"
+      ],
+      "connected_systems": [
+        "Messagerie de démonstration",
+        "Tableau de suivi fictif"
+      ],
+      "state": "unknown",
+      "evidence_state": "observed",
+      "evidence_refs": [
+        "doc-01"
+      ]
+    }
+  ],
+  "gaps": [
+    "Activation effective de la règle",
+    "Date de la dernière synchronisation des pièces reçues",
+    "Responsable technique du traitement"
+  ]
+}

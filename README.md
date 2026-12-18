@@ -18,7 +18,7 @@ DUBSAR peut contribuer à la préparation documentaire autour de l’AI Act. Il 
 - [Profil officiel — Sofiane Kotni](https://dubsar.ai/fr/sofiane-kotni/)
 - [DUBSAR — site](https://dubsar.ai/)
 - [DUBSAR — documentation publique](https://github.com/kotnisofiane-bit/DUBSAR)
-- [DUBSAR Agent Skills — ressources publiques MIT](https://github.com/kotnisofiane-bit/dubsar-agent-skills)
+- [Deux skills DUBSAR en pratique — exemple de relance en copropriété](https://github.com/kotnisofiane-bit/kotnisofiane-bit/tree/main/agent-skills)
 - [LinkedIn](https://www.linkedin.com/in/sofiane-kotni/)
 - [_Digital Trust_ — édition française](https://www.amazon.fr/dp/B0H739BFJP)
 - [_Digital Trust_ — English edition](https://www.amazon.fr/dp/B0GZ4RH1KX)

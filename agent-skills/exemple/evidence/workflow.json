@@ -1,0 +1,25 @@
+{
+  "scenario": "Exercice fictif en copropriété",
+  "workflow_id": "relance-rapport",
+  "declencheur": "Chaque matin, pour les missions au statut « en attente » depuis au moins sept jours.",
+  "entrees": [
+    "Date de la demande",
+    "Identifiant du bâtiment et de la mission",
+    "Statut du rapport"
+  ],
+  "etapes": [
+    "Consulter le tableau de suivi.",
+    "Préparer un brouillon pour le contact du prestataire enregistré dans le dossier.",
+    "Envoyer le message au prestataire après validation du brouillon par le gestionnaire."
+  ],
+  "sources": [
+    "Messagerie de démonstration",
+    "Tableau de suivi fictif"
+  ],
+  "inconnues": [
+    "Date de la dernière synchronisation des pièces reçues",
+    "Responsable technique du traitement",
+    "Activation effective de la règle"
+  ],
+  "limite": "Cette description fictive ne contient aucune donnée client. Aucun message n’est envoyé."
+}

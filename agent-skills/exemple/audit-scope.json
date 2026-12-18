@@ -1,0 +1,29 @@
+{
+  "format": "dubsar.audit-scope/1",
+  "case_id": "demo-copro-01",
+  "objective": "Repérer les contrôles à prévoir avant une relance par courriel.",
+  "in_scope": [
+    "Relance pour un rapport de diagnostic non retrouvé"
+  ],
+  "approved_evidence": [
+    "doc-01"
+  ],
+  "excluded": [
+    "Données personnelles",
+    "Tout accès à un système réel"
+  ],
+  "time_window": null,
+  "completion_criteria": [
+    "Citer la source de chaque constat et identifier les inconnues."
+  ],
+  "limitations": [
+    "Exercice fictif, sans exécution."
+  ],
+  "approval": {
+    "approved_by": "demo-owner",
+    "approved_at": "2026-01-01T12:00:00Z",
+    "approval_ref": "synthetic-example-approval",
+    "source": "user-provided"
+  },
+  "status": "approved"
+}

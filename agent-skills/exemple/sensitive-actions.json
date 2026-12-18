@@ -1,0 +1,28 @@
+{
+  "format": "dubsar.sensitive-actions/1",
+  "case_id": "demo-copro-01",
+  "review_status": "pending",
+  "actions": [
+    {
+      "id": "envoi-01",
+      "automation_id": "relance-rapport",
+      "effect": "Envoyer une relance au prestataire identifié dans le dossier.",
+      "classes": [
+        "communication"
+      ],
+      "current_safeguards": [
+        "Validation du brouillon par le gestionnaire prévue dans le descriptif."
+      ],
+      "evidence_refs": [
+        "doc-01"
+      ],
+      "uncertainties": [
+        "La date de dernière synchronisation des pièces reçues est inconnue."
+      ],
+      "proposed_review_point": "Avant l’envoi, rapprocher les pièces reçues de la mission et du bâtiment.",
+      "proposed_stop_condition": "Conserver le brouillon si la vérification est impossible. Annuler la relance si le rapport est retrouvé.",
+      "accountable_role": "Gestionnaire",
+      "human_status": "unreviewed"
+    }
+  ]
+}
